@@ -1,0 +1,11 @@
+# 忽略 node_modules 文件夹（核心配置）
+node_modules/
+
+# 可选：补充 Node.js 项目常见忽略项
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.env
+dist/
+build/
